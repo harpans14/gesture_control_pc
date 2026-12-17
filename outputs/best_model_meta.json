@@ -1,0 +1,22 @@
+{
+  "best_experiment": "exp2_shufflenetv2",
+  "architecture": "shufflenetv2",
+  "img_size": 128,
+  "class_names": [
+    "palm",
+    "one",
+    "peace",
+    "like",
+    "dislike",
+    "ok",
+    "call",
+    "three",
+    "four",
+    "fist",
+    "no_gesture"
+  ],
+  "test_accuracy": 97.51,
+  "test_macro_f1": 97.48,
+  "onnx_latency_ms": 2.63,
+  "onnx_fps": 380.6
+}

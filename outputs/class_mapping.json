@@ -1,0 +1,42 @@
+{
+  "dataset": "HaGRID Sample 30k 384p",
+  "class_names": [
+    "palm",
+    "one",
+    "peace",
+    "like",
+    "dislike",
+    "ok",
+    "call",
+    "three",
+    "four",
+    "fist",
+    "no_gesture"
+  ],
+  "class_to_idx": {
+    "palm": 0,
+    "one": 1,
+    "peace": 2,
+    "like": 3,
+    "dislike": 4,
+    "ok": 5,
+    "call": 6,
+    "three": 7,
+    "four": 8,
+    "fist": 9,
+    "no_gesture": 10
+  },
+  "gesture_features": {
+    "palm": "Play / Pause (Space)",
+    "one": "Scroll Atas / Prev Video",
+    "peace": "Scroll Bawah / Next Video",
+    "like": "Volume Up (+)",
+    "dislike": "Volume Down (-)",
+    "ok": "Like Video",
+    "call": "Screenshot",
+    "three": "Brightness Up (+10%)",
+    "four": "Brightness Down (-10%)",
+    "fist": "Safety Lock (Aktif/Kunci)",
+    "no_gesture": "Idle / Abaikan"
+  }
+}

@@ -1,0 +1,12 @@
+opencv-python
+mediapipe
+pyautogui
+screen-brightness-control
+onnx
+onnxruntime
+scikit-learn
+matplotlib
+seaborn
+pandas
+tqdm
+pillow

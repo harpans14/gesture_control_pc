@@ -1,0 +1,5 @@
+experiment,architecture,augment,label_smoothing,best_val_f1,test_accuracy,test_precision,test_recall,test_macro_f1,params_M,size_MB,cpu_latency_ms,cpu_fps,train_minutes
+exp1_custom_cnn,custom_cnn,True,0.0,52.83,54.9,55.0,55.18,54.12,0.39,1.51,8.08,123.8,31.42
+exp2_shufflenetv2,shufflenetv2,True,0.1,97.78,97.51,97.5,97.49,97.48,1.26,4.99,16.97,58.9,21.01
+exp3_mobilenetv3_noaug,mobilenetv3_small,False,0.0,96.19,96.68,96.66,96.67,96.66,1.53,5.96,12.71,78.7,19.13
+exp4_mobilenetv3_aug,mobilenetv3_small,True,0.1,97.42,96.34,96.33,96.32,96.31,1.53,5.96,12.93,77.3,23.27
